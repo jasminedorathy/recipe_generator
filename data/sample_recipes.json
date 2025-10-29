@@ -1,0 +1,16 @@
+{
+  "recipes": [
+    {
+      "name": "Vegetable Stir Fry",
+      "ingredients": ["bell peppers", "onions", "carrots", "soy sauce"],
+      "cuisine": "asian",
+      "cooking_time": 20
+    },
+    {
+      "name": "Pasta Primavera", 
+      "ingredients": ["pasta", "zucchini", "tomatoes", "garlic"],
+      "cuisine": "italian",
+      "cooking_time": 25
+    }
+  ]
+}
